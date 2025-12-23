@@ -1,11 +1,14 @@
 value-invest:
 =============
 
-As a value investor, identify, study, determine MOS price of companies per share. Track them with hoildings details of when and how many were bought/sold -- all these are human intelligence and effort.
+As a value investor, identify, study, determine MOS price of companies per share. 
+Track them with hoildings details of when and how many were bought/sold 
+All these are human effort.
 
-Challenging part is not able to track it price swings on a daily basis, hence, opportunities are missed.
+Challenging part is not having time to track price swings on a daily basis, hence, opportunities are missed.
 
 Solution is to automate with a machine learning model!
+Responsibility of the machine learning model is to determine the action given all data is fed as features
 
 
 Use Cases Explained:
