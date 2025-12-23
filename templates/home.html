@@ -1,0 +1,28 @@
+<html>
+    <body bgcolor=#d4a3ae>
+
+        <center>
+
+        <h1> Assist Value Investing </h1><br>
+
+        <form method="POST", action="{{url_for('home')}}">
+           <b>Symbol_Encoded :  <input type="text", name='symbol_encoded', placeholder="enter symbol encoded"> <br><br>
+            MOS price :  <input type="text", name='mos_price', placeholder="enter MOS Price"> <br><br>
+            Full price :  <input type="text", name='full_price', placeholder="enter full price"> <br><br>
+            Current price : <input type="text", name='curr_price', placeholder="enter current price"> <br><br>
+            This qty : <input type="text", name='this_qty', placeholder="enter this qty"> <br><br>
+            This price : <input type="text", name='this_price', placeholder="enter this price"> <br><br>
+            Days since 1901-01-01 : <input type="text", name='days_since_reference', placeholder="enter days since 1901-01-01"> <br><br>
+            Tot qty : <input type="text", name='tot_qty', placeholder="enter tot qty"> <br><br>
+            Tot avg price : <input type="text", name='tot_avg_price', placeholder="enter tot avg price"> <br><br>
+            Remaining qty ex this : <input type="text", name='remn_ex_this_qty', placeholder="enter remaining qty ex this"> <br><br>
+            Remaining current price : <input type="text", name='remn_ex_this_avg_price', placeholder="enter current price"> <br><br></b>
+            <input type="submit" , value='predict!' >
+        </form>
+
+        Predicted action : <input type="text", name='predicted_action' value="{{ predicted_action_string }}" readonly>
+
+    </center>
+
+    </body>
+</html>

@@ -1,0 +1,14 @@
+[project]
+name = "value-invest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "datetime>=5.5",
+    "flask>=3.1.2",
+    "matplotlib>=3.9.4",
+    "notebook>=7.5.0",
+    "scikit-learn>=1.6.1",
+    "yfinance>=0.2.66",
+]
